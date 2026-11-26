@@ -1,6 +1,6 @@
 --!strict
 
-local ServerStorage = game:GetService("ServerStorage")
+local ServerScriptService = game:GetService("ServerScriptService")
 local Shared = game.ReplicatedStorage.Shared
 local RunContext = require(Shared.RunContext)
 
@@ -13,7 +13,7 @@ local Services = {} :: {
     [string]: Service
 }
 
-for _, desc in ServerStorage:GetDescendants() do
+for _, desc in ServerScriptService:GetDescendants() do
     if desc:IsA("ModuleScript") then
         local name = desc.Name
 
