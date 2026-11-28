@@ -1,0 +1,8 @@
+std = "roblox"
+
+exclude = [
+    "Packages/**",
+]
+
+[rules]
+global_usage = "allow"
